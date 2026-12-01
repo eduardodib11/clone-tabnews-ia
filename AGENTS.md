@@ -21,8 +21,13 @@ app/            # rotas e páginas (Next.js App Router)
   page.js       # página inicial ("Em Construção")
   confete.js    # componente cliente com a animação de confete
   globals.css   # estilos globais
+  favicon.ico   # ícone da aba (16, 32 e 48 px)
+  icon.svg      # ícone em vetor, mesmo desenho do favicon
 AGENTS.md       # orientações para agentes de IA
 CLAUDE.md       # importa o AGENTS.md
+eslint.config.mjs # configuração do ESLint (eslint-config-next/core-web-vitals)
+.prettierrc     # configuração do Prettier (padrões)
+.prettierignore # arquivos que o Prettier ignora (skills de terceiros)
 next.config.js  # configuração do Next.js (CSS embutido no HTML)
 package.json    # dependências e scripts npm
 ```
@@ -33,5 +38,8 @@ package.json    # dependências e scripts npm
 npm run dev    # servidor de desenvolvimento
 npm run build  # build de produção
 npm run start  # servir o build de produção
+npm run lint   # verificar o código com ESLint
+npm run lint:fix # corrigir automaticamente o que for possível
+npm run format # formatar os arquivos com Prettier
+npm run format:check # verificar se os arquivos estão formatados
 ```
-
