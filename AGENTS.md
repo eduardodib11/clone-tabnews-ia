@@ -28,6 +28,8 @@ CLAUDE.md       # importa o AGENTS.md
 eslint.config.mjs # configuração do ESLint (eslint-config-next/core-web-vitals)
 .prettierrc     # configuração do Prettier (padrões)
 .prettierignore # arquivos que o Prettier ignora (skills de terceiros)
+.husky/         # hooks do Git (pre-commit roda o lint-staged)
+.lintstagedrc.json # ESLint e Prettier nos arquivos em stage
 next.config.js  # configuração do Next.js (CSS embutido no HTML)
 package.json    # dependências e scripts npm
 ```
@@ -43,3 +45,7 @@ npm run lint:fix # corrigir automaticamente o que for possível
 npm run format # formatar os arquivos com Prettier
 npm run format:check # verificar se os arquivos estão formatados
 ```
+
+## Hook de pre-commit
+
+O Husky é ativado pelo script `prepare` ao rodar `npm install`. A cada commit, o lint-staged roda `eslint --fix` e `prettier --write` nos arquivos em stage. Problemas de formatação são corrigidos automaticamente; erros de lint ou de sintaxe bloqueiam o commit.
