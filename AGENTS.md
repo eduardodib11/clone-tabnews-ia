@@ -18,10 +18,12 @@ As versões exatas das dependências estão no `package.json`.
 ```
 app/            # rotas e páginas (Next.js App Router)
   layout.js     # layout raiz
-  page.js       # página inicial
+  page.js       # página inicial ("Em Construção")
+  confete.js    # componente cliente com a animação de confete
   globals.css   # estilos globais
 AGENTS.md       # orientações para agentes de IA
 CLAUDE.md       # importa o AGENTS.md
+next.config.js  # configuração do Next.js (CSS embutido no HTML)
 package.json    # dependências e scripts npm
 ```
 
