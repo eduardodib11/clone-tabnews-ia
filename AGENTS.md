@@ -28,6 +28,7 @@ CLAUDE.md       # importa o AGENTS.md
 eslint.config.mjs # configuração do ESLint (eslint-config-next/core-web-vitals)
 .prettierrc     # configuração do Prettier (padrões)
 .prettierignore # arquivos que o Prettier ignora (skills de terceiros)
+.github/workflows/linting.yaml # CI: ESLint e Prettier em pull requests
 .husky/         # hooks do Git (pre-commit roda o lint-staged)
 .lintstagedrc.json # ESLint e Prettier nos arquivos em stage
 next.config.js  # configuração do Next.js (CSS embutido no HTML)
