@@ -6,7 +6,9 @@ describe("GET /", () => {
   test("retorna 200 e mostra a página Em Construção", async () => {
     const resposta = await fetch(`${urlBase}/`);
     expect(resposta.status).toBe(200);
-    expect(await resposta.text()).toContain("Em Construção");
+    // Confere o <h1> e não o HTML inteiro: o <title> do layout também diz
+    // "Em Construção" e faria o teste passar mesmo com a home quebrada.
+    expect(await resposta.text()).toMatch(/<h1[^>]*>🚧 Em Construção 🚧<\/h1>/);
   });
 });
 

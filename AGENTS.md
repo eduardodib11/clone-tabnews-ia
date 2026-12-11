@@ -36,7 +36,7 @@ next.config.js  # configuração do Next.js (CSS embutido no HTML)
 vitest.config.mjs # configuração do Vitest
 tests/          # testes de integração (Vitest)
   servidor.mjs  # sobe o `next start` numa porta livre e o desliga no fim
-  paginas.test.mjs # home retorna 200 com "Em Construção"; rota inexistente, 404
+  paginas.test.mjs # home retorna 200 com o título "Em Construção"; rota inexistente, 404
 package.json    # dependências e scripts npm
 ```
 
