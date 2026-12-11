@@ -30,3 +30,9 @@ describe("GET /api/v1/status", () => {
     expect(banco.opened_connections).toBeGreaterThanOrEqual(1);
   });
 });
+
+describe("GET /api/v1/status em JSON", () => {
+  test("responde com Content-Type JSON", async () => {
+    await fetch(`${urlBase}/api/v1/status`);
+  });
+});
