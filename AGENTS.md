@@ -29,9 +29,14 @@ eslint.config.mjs # configuração do ESLint (eslint-config-next/core-web-vitals
 .prettierrc     # configuração do Prettier (padrões)
 .prettierignore # arquivos que o Prettier ignora (skills de terceiros)
 .github/workflows/linting.yaml # CI: ESLint e Prettier em pull requests
+.github/workflows/tests.yaml # CI: npm test (build + Vitest) em pull requests
 .husky/         # hooks do Git (pre-commit roda o lint-staged)
 .lintstagedrc.json # ESLint e Prettier nos arquivos em stage
 next.config.js  # configuração do Next.js (CSS embutido no HTML)
+vitest.config.mjs # configuração do Vitest
+tests/          # testes de integração (Vitest)
+  servidor.mjs  # sobe o `next start` numa porta livre e o desliga no fim
+  paginas.test.mjs # home retorna 200 com o título "Em Construção"; rota inexistente, 404
 package.json    # dependências e scripts npm
 ```
 
@@ -41,6 +46,7 @@ package.json    # dependências e scripts npm
 npm run dev    # servidor de desenvolvimento
 npm run build  # build de produção
 npm run start  # servir o build de produção
+npm test       # build de produção + testes de integração com Vitest
 npm run lint   # verificar o código com ESLint
 npm run lint:fix # corrigir automaticamente o que for possível
 npm run format # formatar os arquivos com Prettier
