@@ -11,6 +11,7 @@ Orientações para agentes de IA ao trabalhar neste repositório.
 - Next.js (App Router)
 - React
 - PostgreSQL 19.0 (local, via Docker Compose)
+- Neon (Postgres do Preview na Vercel, via `DATABASE_URL`)
 
 As versões exatas das dependências estão no `package.json`.
 
@@ -27,7 +28,7 @@ app/            # rotas e páginas (Next.js App Router)
   api/v1/status/route.js # GET /api/v1/status: hora atual e dados do banco
 infra/
   compose.yaml  # Postgres 19.0 (postgres:19.0-alpine) na porta 5432
-  database.js   # query(): abre uma conexão, consulta e fecha
+  database.js   # query(): abre uma conexão, consulta e fecha; prefere a DATABASE_URL (com SSL)
 .env.development # credenciais do banco local (só desenvolvimento)
 AGENTS.md       # orientações para agentes de IA
 CLAUDE.md       # importa o AGENTS.md
